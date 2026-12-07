@@ -472,6 +472,7 @@ h1 .ks,h2 .ks{text-wrap:balance}
 .designer-awards li{padding:3px 9px;border:1px solid var(--accent);color:var(--accent-dark);font-size:12px;font-weight:700;line-height:1.45}
 .designer-book{display:block;margin-top:14px;padding:9px 12px;border:1px solid var(--accent);color:var(--accent-dark);font-size:13px;font-weight:700;text-align:center;text-decoration:none}
 .designer-book:hover{background:var(--accent);color:#fff}
+.designer-body .off{margin-top:8px;font-size:13px;color:var(--accent-dark);font-weight:600}
 .designer-card:target{outline:2px solid var(--accent);outline-offset:2px}
 .designer-body details.certs summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--ink-soft)}
 .designer-body details.certs ul{margin-top:8px}
