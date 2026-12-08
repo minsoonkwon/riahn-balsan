@@ -1,0 +1,61 @@
+/* 매장 게시판 관리자 페이지 (원본: _build/board/admin/admin.css) */
+:root{--bg:#F7F3EE;--card:#FDFBF8;--ink:#3E362E;--soft:#7A6F63;--accent:#A98467;--dark:#8C6B50;--line:#DDD3C4;--lsoft:#EAE3D8;--bad:#B4442F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;word-break:keep-all;font-size:15px}
+img{max-width:100%;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:var(--dark)}
+[hidden]{display:none!important}
+.ad-top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;background:rgba(247,243,238,.95);border-bottom:1px solid var(--line)}
+.ad-logo img{height:32px;width:auto}
+.ad-top strong{font-size:15px;letter-spacing:.04em}
+.ad-top .ad-link{margin-left:auto}
+.ad-main{max-width:720px;margin:0 auto;padding:24px 16px 80px}
+h1{font-size:21px;letter-spacing:.03em}
+.ad-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.ad-note{font-size:13px;color:var(--soft);margin:8px 0 14px}
+.ad-warn{font-size:14px;color:var(--bad);margin:10px 0;font-weight:600}
+.ad-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:0;border-radius:6px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+.ad-btn:hover{background:var(--dark)}
+.ad-btn:disabled{opacity:.6;cursor:wait}
+.ad-btn-line{background:transparent;border:1px solid var(--accent);color:var(--dark)}
+.ad-btn-line:hover{background:var(--card)}
+.ad-link{background:none;border:0;color:var(--dark);font-weight:600;cursor:pointer;padding:8px 4px}
+.ad-form{display:grid;gap:16px;margin-top:16px}
+.ad-form label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.ad-form small{font-weight:400;color:var(--soft)}
+.ad-form input[type=text],.ad-form input[type=email],.ad-form input[type=password],.ad-form input[type=date],.ad-form select,.ad-form textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;font-weight:400;font-size:16px}
+.ad-form textarea{resize:vertical;line-height:1.6}
+.ad-form input:focus,.ad-form select:focus,.ad-form textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:var(--accent)}
+.ad-kinds{border:0;display:flex;flex-wrap:wrap;gap:8px}
+.ad-kinds legend{font-weight:600;font-size:14px;margin-bottom:6px}
+.ad-kinds label{display:flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid var(--line);border-radius:100px;background:var(--card);cursor:pointer;font-weight:600}
+.ad-kinds label:has(input:checked){border-color:var(--accent);background:var(--accent);color:#fff}
+.ad-dates{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ad-only{display:grid;gap:16px}
+.ad-photos{display:grid;gap:10px;padding:14px;border:1px dashed var(--line);border-radius:8px;background:var(--card)}
+.ad-ph-head small{color:var(--soft);font-size:12.5px}
+#photos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#photos li{position:relative;aspect-ratio:1;background:var(--lsoft);border-radius:4px;overflow:hidden}
+#photos img{width:100%;height:100%;object-fit:cover}
+#photos li:first-child::after{content:"대표";position:absolute;left:6px;top:6px;background:var(--accent);color:#fff;font-size:11px;font-weight:700;padding:1px 7px;border-radius:100px}
+#photos .ph-btns{position:absolute;right:4px;bottom:4px;display:flex;gap:4px}
+#photos .ph-btns button{width:30px;height:30px;border:0;border-radius:50%;background:rgba(30,24,18,.7);color:#fff;font-size:15px;cursor:pointer;line-height:1}
+.ad-tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.ad-tabs button{padding:6px 14px;border:1px solid var(--line);border-radius:100px;background:var(--card);cursor:pointer;font-size:13.5px;font-weight:600;color:var(--soft)}
+.ad-tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.ad-list{list-style:none;display:grid;gap:10px}
+.ad-item{display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;padding:12px;background:var(--card);border:1px solid var(--lsoft);border-radius:8px}
+.ad-item.is-hidden{opacity:.55}
+.ad-thumb{width:64px;height:64px;border-radius:4px;object-fit:cover;background:var(--lsoft)}
+.ad-meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--soft)}
+.ad-meta .k{font-weight:700;color:var(--dark)}
+.ad-meta .st{padding:0 7px;border-radius:100px;border:1px solid var(--line)}
+.ad-item b{display:block;font-size:15px;margin-top:2px}
+.ad-acts{grid-column:1/-1;display:flex;gap:6px;justify-content:flex-end}
+.ad-acts button{padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:pointer;font-size:13px;font-weight:600}
+.ad-acts button.del{color:var(--bad);border-color:#E3C2B8}
+.ad-empty{text-align:center;color:var(--soft);padding:40px 0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);max-width:calc(100% - 32px);padding:12px 18px;border-radius:8px;background:var(--ink);color:#fff;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:.25s;z-index:9}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toast.bad{background:var(--bad)}

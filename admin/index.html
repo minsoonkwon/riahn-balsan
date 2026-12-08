@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>게시판 관리 | 리안헤어 발산점</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<!-- 매장 게시판 관리자 페이지 (원본: riahn-site-builder/_build/board/admin/ — gen.py 가 복사, 여기서 고치지 말 것) -->
+<header class="ad-top">
+  <a href="/" class="ad-logo"><img src="/images/logo.png" alt="리안헤어 발산점" width="600" height="215"></a>
+  <strong>게시판 관리</strong>
+  <button type="button" id="logout" class="ad-link" hidden>로그아웃</button>
+</header>
+
+<main class="ad-main">
+  <section id="v-login" hidden>
+    <h1>관리자 로그인</h1>
+    <p class="ad-note">매장 소식 · 이벤트 · 디자이너 스타일 사진을 올리는 곳입니다.</p>
+    <p class="ad-warn" id="no-cfg" hidden>아직 연결 설정 전입니다. 본사에 문의해 주세요.</p>
+    <form id="f-login" class="ad-form" autocomplete="on">
+      <label>이메일<input type="email" name="email" required autocomplete="username"></label>
+      <label>비밀번호<input type="password" name="password" required autocomplete="current-password"></label>
+      <button type="submit" class="ad-btn">로그인</button>
+    </form>
+  </section>
+
+  <section id="v-list" hidden>
+    <div class="ad-bar">
+      <h1>올린 글</h1>
+      <button type="button" id="new" class="ad-btn">+ 새 글 쓰기</button>
+    </div>
+    <p class="ad-note">올린 글은 보통 15분 안에 홈페이지에 나타납니다. 숨긴 글은 홈페이지에서 빠집니다.
+      <a href="/news/" target="_blank" rel="noopener">홈페이지 소식 보기</a></p>
+    <nav class="ad-tabs" id="filter" aria-label="종류">
+      <button type="button" data-k="all" class="on">전체</button>
+      <button type="button" data-k="news">소식</button>
+      <button type="button" data-k="event">이벤트</button>
+      <button type="button" data-k="style">스타일</button>
+    </nav>
+    <ul id="list" class="ad-list"></ul>
+  </section>
+
+  <section id="v-edit" hidden>
+    <div class="ad-bar">
+      <h1 id="edit-h">새 글 쓰기</h1>
+      <button type="button" id="cancel" class="ad-link">← 목록</button>
+    </div>
+    <form id="f-post" class="ad-form">
+      <fieldset class="ad-kinds">
+        <legend>종류</legend>
+        <label><input type="radio" name="kind" value="news" checked> 매장 소식</label>
+        <label><input type="radio" name="kind" value="event"> 이벤트</label>
+        <label><input type="radio" name="kind" value="style"> 디자이너 스타일</label>
+      </fieldset>
+      <div class="ad-only" data-for="style">
+        <label>디자이너<select name="designer"><option value="">골라 주세요</option></select></label>
+        <label><span>시술 <small>(선택)</small></span><select name="category"><option value="">고르지 않음</option></select></label>
+      </div>
+      <div class="ad-only ad-dates" data-for="event">
+        <label>시작일<input type="date" name="start"></label>
+        <label>종료일<input type="date" name="end"></label>
+      </div>
+      <label><span>제목 <small>(40자 이내)</small></span><input type="text" name="title" maxlength="40" required></label>
+      <label>내용<textarea name="body" rows="9" placeholder="가격·기간·대상 같은 정확한 내용을 적어 주세요."></textarea></label>
+      <div class="ad-photos">
+        <div class="ad-ph-head"><b>사진</b> <small>첫 사진이 대표 사진 · 최대 10장</small></div>
+        <ul id="photos"></ul>
+        <label class="ad-btn ad-btn-line">사진 고르기<input type="file" id="pick" accept="image/jpeg,image/png,image/webp,image/heic" multiple hidden></label>
+        <p class="ad-note">고객 얼굴이 나온 사진은 고객 동의를 받은 경우에만 올려 주세요. 사진은 자동으로 줄여서 올라가고 위치 정보는 지워집니다.</p>
+      </div>
+      <button type="submit" class="ad-btn" id="submit">올리기</button>
+    </form>
+  </section>
+</main>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script>window.BOARD_CFG = {"store": "balsan", "supabase_url": "https://mncfwahsejcsbnzlkdnz.supabase.co", "anon_key": "sb_publishable_ih6IUdkxUcPKaOcEVvOvVw_uyezcF7Z", "name": "리안헤어 발산점", "domain": "https://riahn-balsan.kr", "designers": [{"key": "jiyeon", "name": "지연", "rank": "부원장"}, {"key": "minji", "name": "민지", "rank": "디자이너"}, {"key": "songgeun", "name": "송근", "rank": "디자이너"}, {"key": "hyeok", "name": "허혁(헉스)", "rank": "원장"}, {"key": "haram", "name": "하람", "rank": "인턴"}], "categories": ["커트", "펌", "염색", "클리닉"], "labels": {"news": "매장 소식", "event": "이벤트", "style": "디자이너 스타일"}};</script>
+<script src="/admin/admin.js"></script>
+</body>
+</html>

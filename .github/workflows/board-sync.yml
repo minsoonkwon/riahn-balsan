@@ -1,0 +1,30 @@
+# 매장 게시판 글 → 정적 페이지 (원본: riahn-site-builder/_build/board/board-sync.yml — gen.py 가 복사)
+# 관리자 페이지(/admin/)에서 올린 글을 Supabase 에서 받아 /news/ /events/ /styles/ · 홈 칸 · sitemap 을 만들고 커밋한다.
+name: board-sync
+on:
+  schedule:
+    - cron: "*/15 * * * *"        # 15분마다 (GitHub 사정으로 몇 분 늦을 수 있음)
+  workflow_dispatch:               # 손으로 돌리기
+  repository_dispatch:
+    types: [board]                 # 글 올릴 때 Supabase 가 보내는 신호 (설정했을 때만)
+permissions:
+  contents: write
+concurrency:
+  group: board-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: 글 받아 페이지 만들기
+        run: python3 .github/board/sync.py
+      - name: 바뀐 것만 커밋
+        run: |
+          git config user.name "riahn-board-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "바뀐 것 없음"; exit 0; fi
+          git commit -m "게시판 글 반영"
+          git push
