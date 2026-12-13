@@ -375,6 +375,7 @@
   
   
   
+  
   <!--BOARD-->
   <url>
     <loc>https://riahn-balsan.kr/news/</loc>
@@ -392,10 +393,24 @@
   </url>
   <url>
     <loc>https://riahn-balsan.kr/styles/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261213-9184c3/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261213-9184c3/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261213-9184c3/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261213-b51727/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261213-b51727/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261213-b51727/"/>
   </url>
   <url>
     <loc>https://riahn-balsan.kr/styles/20261209-cb2074/</loc>
