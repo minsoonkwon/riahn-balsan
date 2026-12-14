@@ -473,6 +473,8 @@ h1 .ks,h2 .ks{text-wrap:balance}
 
 
 
+
+
 /* ▼ designer_extras (자동 삽입 — 직접 고치지 말 것, _build/designer_extras.py) */
 .designer-jump{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 26px}
 .designer-jump a{display:inline-block;padding:7px 15px;border:1px solid var(--line);border-radius:100px;background:var(--bg-card);color:var(--ink);font-size:13px;font-weight:600;text-decoration:none}
@@ -527,6 +529,11 @@ h1 .ks,h2 .ks{text-wrap:balance}
 .svc-works .pf-row li{flex-basis:44%}
 .svc-works .pf-item img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
 @media(min-width:720px){.svc-works .pf-row li{flex-basis:23%}}
+.svc-guide ol{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.svc-guide li{background:var(--bg-card);border:1px solid var(--line-soft);padding:20px 22px}
+.svc-guide h3{font-size:16px;line-height:1.5;color:var(--accent-dark);margin-bottom:8px}
+.svc-guide li p{font-size:14.5px;line-height:1.75}
+@media(min-width:900px){.svc-guide ol{grid-template-columns:repeat(3,1fr)}}
 /* ▲ designer_extras */
 
 /* ▼ board (자동 삽입 — 직접 고치지 말 것, _build/board/kit.py) */
