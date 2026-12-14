@@ -11,6 +11,7 @@
 
 만드는 것
   /news/ /events/ /styles/ 목록, /<종류>/<글주소>/ 글 페이지, 홈 「매장 소식 · 이벤트」 칸,
+  디자이너 소개(ko) 카드의 자기 스타일 글,
   sitemap.xml 게시판 주소, images/board/ 사진 (Supabase 저장소에서 내려받아 저장소에 둠)
 """
 import datetime as dt
@@ -27,6 +28,8 @@ ROOT = os.path.dirname(os.path.dirname(BASE))
 KST = dt.timezone(dt.timedelta(hours=9))
 DIRS = {"news": "news", "event": "events", "style": "styles"}          # DB 종류 → 주소
 KINDS = ["news", "event", "style"]
+D_MARK = re.compile(r"(<!--BOARD:d:([A-Za-z0-9_-]+)-->).*?(<!--/BOARD:d-->)", re.S)   # 디자이너 카드 안 자기 글 자리
+D_MAX = 3                                                               # 카드에 보이는 글 수
 HOME_B, HOME_E = "<!--BOARD:home-->", "<!--/BOARD:home-->"
 SM_B, SM_E = "<!--BOARD-->", "<!--/BOARD-->"
 IMG_DIR = "images/board"
@@ -356,6 +359,23 @@ def home_block(cfg, posts):
             + f'\n    </div>\n    <p class="center-cta board-btns">{"".join(btns)}</p>\n  </div>\n</section>\n')
 
 
+def designer_block(cfg, posts, key):
+    """디자이너 소개 카드 안: 그 디자이너가 올린 스타일 글 최신 3개 (없으면 빈칸)"""
+    mine = [p for p in posts if p["kind"] == "style" and p["designer"] == key]
+    if not mine:
+        return ""
+    name = dmap(cfg)[key]["name"] if key in dmap(cfg) else ""
+    li = []
+    for p in mine[:D_MAX]:
+        im = img(cfg, p["images"][0], alt_of(cfg, p)) if p["images"] else ""
+        day = p["created"].date()
+        m = f'<time datetime="{day.isoformat()}">{ymd(day)}</time>' + (f' · {A(p["category"])}' if p["category"] else "")
+        li.append(f'              <li><a href="{href(p)}">{im}<span><span class="t">{A(p["title"])}</span><span class="m">{m}</span></span></a></li>')
+    more = (f'<a href="/styles/#d-{key}" aria-label="{A(name)} 스타일 글 전체 보기">전체 보기</a>' if len(mine) > D_MAX else "")
+    return (f'\n          <div class="d-posts">\n            <div class="d-posts-head"><span>{A(name)} 스타일 글 {len(mine)}</span>{more}</div>\n'
+            f'            <ul>\n' + "\n".join(li) + "\n            </ul>\n          </div>\n")
+
+
 # ───────── 쓰기 ─────────
 def wr(rel, s):
     full = os.path.join(ROOT, rel)
@@ -404,13 +424,22 @@ def render(cfg, tpl, posts):
         if HOME_B in s:
             new = re.sub(re.escape(HOME_B) + ".*?" + re.escape(HOME_E), lambda m: HOME_B + home_block(cfg, posts) + HOME_E, s, flags=re.S)
             home_changed = wr("index.html", new)
+    # 디자이너 소개 카드 (한국어) — 각자 자기 스타일 글만
+    dp = os.path.join(ROOT, "designers", "index.html")
+    designers_changed = False
+    if os.path.exists(dp):
+        s = open(dp, encoding="utf-8").read()
+        if D_MARK.search(s):
+            designers_changed = wr("designers/index.html",
+                                   D_MARK.sub(lambda m: m.group(1) + designer_block(cfg, posts, m.group(2)) + m.group(3), s))
     # sitemap
     sp = os.path.join(ROOT, "sitemap.xml")
     s = open(sp, encoding="utf-8").read()
     s = re.sub(r"\n?" + re.escape(SM_B) + ".*?" + re.escape(SM_E), "", s, flags=re.S)
     t = today().isoformat()
-    if home_changed:                                                    # 홈 칸이 바뀌면 홈 lastmod 도 오늘
-        s = re.sub(r"(<loc>" + re.escape(cfg["domain"]) + r"/</loc>\s*<lastmod>)[^<]*", r"\g<1>" + t, s, count=1)
+    for changed, path in ((home_changed, "/"), (designers_changed, "/designers/")):   # 칸이 바뀐 페이지는 lastmod 도 오늘
+        if changed:
+            s = re.sub(r"(<loc>" + re.escape(cfg["domain"] + path) + r"</loc>\s*<lastmod>)[^<]*", r"\g<1>" + t, s, count=1)
     urls = "".join(f'\n  <url>\n    <loc>{cfg["domain"]}/{p}</loc>\n    <lastmod>{min(d.isoformat(), t) if d else t}</lastmod>\n'
                    f"    <priority>{pr}</priority>\n"
                    f'    <xhtml:link rel="alternate" hreflang="ko" href="{cfg["domain"]}/{p}"/>\n'
