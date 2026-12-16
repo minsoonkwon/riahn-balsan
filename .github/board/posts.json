@@ -1,5 +1,66 @@
 [
  {
+  "id": "d844782e-5e50-4830-9c57-b5774c511c60",
+  "store": "balsan",
+  "kind": "style",
+  "title": "모발 크리닉",
+  "body": "모발 클리닉의 핵심은 화학 시술이나 열로 빠져나간 수분, 단백질, 유분을 모발 내부(모피질)부터 겉면(모표피)까지 단계별로 채우고 코팅해 유지력을 높이는 것입니다\n\n가격은 120,000~ 160,000원이고 시간은 1시간반정도 소요 됩니다",
+  "images": [
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/3eaffdd9-c359-4039-ad5c-c27ec06c1b7b.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/0b26eaeb-0e7d-404c-b4c4-c4f4150e2f8c.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/2f90588d-8aed-4ed1-8c18-94a80b982c7f.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/cb7d3767-8a19-43d9-84a7-ad2cdb33072d.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/3f1f9778-c452-41c3-86f7-c3fd8a9a3e3b.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/4184c666-5535-47bc-873d-271f79768ddb.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/b503e1e3-b5a1-4270-bd24-ed60dfacde05.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/6d3c34e4-aba5-4f63-801b-c1e0d4e85bdf.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/9e859886-2209-4641-a728-b9eeaa95da38.jpg"
+   }
+  ],
+  "designer": "minji",
+  "category": "클리닉",
+  "start_date": null,
+  "end_date": null,
+  "hidden": false,
+  "created_at": "2026-12-16T02:50:39.915693+00:00",
+  "updated_at": "2026-12-16T02:52:33.369058+00:00"
+ },
+ {
   "id": "5f93c663-5d22-4cf9-9c99-50d8cc293bfb",
   "store": "balsan",
   "kind": "style",
@@ -155,17 +216,17 @@
    {
     "h": 2133,
     "w": 1600,
+    "path": "balsan/0640bb0c-ccdd-46d1-90bb-983fd98b3f56.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
     "path": "balsan/04ea97af-37d7-40a9-850d-267b2d68f0b8.jpg"
    },
    {
     "h": 2133,
     "w": 1600,
     "path": "balsan/c101ddfe-646f-4da5-8ade-fc9f003f8f96.jpg"
-   },
-   {
-    "h": 2133,
-    "w": 1600,
-    "path": "balsan/0640bb0c-ccdd-46d1-90bb-983fd98b3f56.jpg"
    }
   ],
   "designer": "minji",
@@ -174,6 +235,6 @@
   "end_date": null,
   "hidden": false,
   "created_at": "2026-12-09T06:36:33.145156+00:00",
-  "updated_at": "2026-12-09T06:39:01.97445+00:00"
+  "updated_at": "2026-12-16T02:52:59.3779+00:00"
  }
 ]
