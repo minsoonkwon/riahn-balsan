@@ -203,7 +203,7 @@
   </url>
   <url>
     <loc>https://riahn-balsan.kr/designers/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/designers/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://riahn-balsan.kr/en/designers/"/>
@@ -372,6 +372,7 @@
   
   
   
+  
   <!--BOARD-->
   <url>
     <loc>https://riahn-balsan.kr/news/</loc>
@@ -389,10 +390,129 @@
   </url>
   <url>
     <loc>https://riahn-balsan.kr/styles/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-6f5bf2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-6f5bf2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-6f5bf2/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-482af7/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-482af7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-482af7/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-d19831/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-d19831/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-d19831/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-b2faf8/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-b2faf8/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-b2faf8/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-3d5b71/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-3d5b71/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-3d5b71/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-52e3fb/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-52e3fb/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-52e3fb/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-afb6d7/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-afb6d7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-afb6d7/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-2c3ffe/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-2c3ffe/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-2c3ffe/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-767014/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-767014/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-767014/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-4e2a4a/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-4e2a4a/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-4e2a4a/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-5ea18a/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-5ea18a/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-5ea18a/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-0d295f/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-0d295f/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-0d295f/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-62d489/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-62d489/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-62d489/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-971cac/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-971cac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-971cac/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-0bf9e7/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-0bf9e7/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-0bf9e7/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-5d0834/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-5d0834/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-5d0834/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/styles/20261217-2b50bf/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/20261217-2b50bf/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/20261217-2b50bf/"/>
   </url>
   <url>
     <loc>https://riahn-balsan.kr/styles/20261216-d84478/</loc>
