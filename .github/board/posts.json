@@ -1,5 +1,123 @@
 [
  {
+  "id": "2c22e1a9-a813-4de5-a3df-0ecccd62e688",
+  "store": "balsan",
+  "kind": "style",
+  "title": "가르마펌 | 자연스러운 볼륨과 입체적인 텍스처",
+  "body": "자연스러운 가르마와 풍성한 컬로 완성한 가르마펌.\n부드러운 볼륨감과 깔끔한 옆라인이 조화를 이루는 스타일입니다.",
+  "images": [
+   {
+    "h": 1149,
+    "w": 900,
+    "path": "balsan/174cfb8e-2aab-4036-992d-d73682f6fb88.jpg"
+   },
+   {
+    "h": 1147,
+    "w": 900,
+    "path": "balsan/1e757f47-7b59-418d-9931-fc4ad7af5751.jpg"
+   },
+   {
+    "h": 1147,
+    "w": 900,
+    "path": "balsan/a5b8d1ab-a10a-4608-9090-ec1b928ff7b4.jpg"
+   },
+   {
+    "h": 1153,
+    "w": 900,
+    "path": "balsan/3b6d1109-de18-4e66-afbb-0a46de63b048.jpg"
+   }
+  ],
+  "designer": "songgeun",
+  "category": "펌",
+  "start_date": null,
+  "end_date": null,
+  "hidden": false,
+  "created_at": "2026-12-19T07:47:55.403432+00:00",
+  "updated_at": "2026-12-19T07:47:55.403432+00:00"
+ },
+ {
+  "id": "6d7493bc-b317-4161-bef2-b31a1b4bf379",
+  "store": "balsan",
+  "kind": "style",
+  "title": "여자 리프컷 | 가벼운 레이어와 자연스러운 실루엣",
+  "body": "얼굴선을 부드럽게 감싸는 레이어와 가벼운 질감으로 완성한 여자 리프컷.\n볼륨감 있는 뒷라인과 자연스럽게 흐르는 옆머리가 조화를 이루는 스타일입니다.",
+  "images": [
+   {
+    "h": 2036,
+    "w": 1600,
+    "path": "balsan/c40ba229-f93d-4eea-98c5-c88e402f13f9.jpg"
+   },
+   {
+    "h": 2043,
+    "w": 1600,
+    "path": "balsan/5748a269-0742-4885-9971-a526ed638ac2.jpg"
+   },
+   {
+    "h": 2043,
+    "w": 1600,
+    "path": "balsan/2e4128b8-32b0-40df-a1ba-1fc466d71186.jpg"
+   },
+   {
+    "h": 2044,
+    "w": 1600,
+    "path": "balsan/33d4fecb-777b-4524-b239-e54f4572298d.jpg"
+   },
+   {
+    "h": 2133,
+    "w": 1600,
+    "path": "balsan/3e1a116b-a953-498f-a384-73e2ac6f5842.jpg"
+   }
+  ],
+  "designer": "songgeun",
+  "category": "커트",
+  "start_date": null,
+  "end_date": null,
+  "hidden": false,
+  "created_at": "2026-12-19T07:46:02.862132+00:00",
+  "updated_at": "2026-12-19T07:46:02.862132+00:00"
+ },
+ {
+  "id": "0029ee32-484a-4308-a822-fb50563b8980",
+  "store": "balsan",
+  "kind": "style",
+  "title": "웨이브 드라이 | 자연스러운 레이어와 풍성한 웨이브",
+  "body": "부드러운 레이어와 자연스럽게 이어지는 웨이브로 완성한 드라이 스타일.\n풍성한 볼륨감과 흐르는 듯한 컬이 여성스러운 분위기를 더해줍니다.",
+  "images": [
+   {
+    "h": 1288,
+    "w": 966,
+    "path": "balsan/8a3cb154-01fd-4ea4-aa31-e387eb07384a.jpg"
+   },
+   {
+    "h": 1910,
+    "w": 966,
+    "path": "balsan/bb09667c-d7b2-4e6f-a466-7bac973cc830.jpg"
+   },
+   {
+    "h": 1288,
+    "w": 966,
+    "path": "balsan/2bdba29b-ad72-42c8-a860-7ec461125553.jpg"
+   },
+   {
+    "h": 1288,
+    "w": 966,
+    "path": "balsan/f378ed11-07a6-41ee-abe4-cdd255557622.jpg"
+   },
+   {
+    "h": 1288,
+    "w": 966,
+    "path": "balsan/fc21b1fc-8b6d-4d5b-8604-d4775e448eb2.jpg"
+   }
+  ],
+  "designer": "songgeun",
+  "category": "커트",
+  "start_date": null,
+  "end_date": null,
+  "hidden": false,
+  "created_at": "2026-12-19T07:44:44.97209+00:00",
+  "updated_at": "2026-12-19T07:44:44.97209+00:00"
+ },
+ {
   "id": "0ef31ca9-4c10-4ded-aa6e-dcf650bd09e4",
   "store": "balsan",
   "kind": "style",
