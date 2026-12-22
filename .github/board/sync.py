@@ -327,6 +327,9 @@ def titles_descs(cfg, posts):
         if t in seen_t:
             stamp = f' ({p["created"].month}.{p["created"].day})'
             t = cut(p["title"], 60 - len(tail) - len(stamp)) + stamp + tail
+            n = 2
+            while t in seen_t:      # 같은 날 같은 제목이 셋 이상 (2026-12-22)
+                st2 = f"{stamp[:-1]}-{n})"; t = cut(p["title"], 60 - len(tail) - len(st2)) + st2 + tail; n += 1
         seen_t.add(t)
         lead = f"{name} {lbl}"
         if p["kind"] == "style" and p["designer"]: lead += f" · {dlabel(cfg, p['designer'])}"
@@ -337,7 +340,10 @@ def titles_descs(cfg, posts):
             d = d.rstrip(". ") + ". " + extra
         d = cut(d, 120)
         if d in seen_d:
-            d = cut(f"{ymd(p['created'].date())} {d}", 120)
+            base, n = d, 2
+            d = cut(f"{ymd(p['created'].date())} {base}", 120)
+            while d in seen_d:
+                d = cut(f"{ymd(p['created'].date())} ({n}) {base}", 120); n += 1
         seen_d.add(d)
         out[p["id"]] = (t, d)
     return out
