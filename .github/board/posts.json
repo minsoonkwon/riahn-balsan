@@ -1,5 +1,36 @@
 [
  {
+  "id": "74dc1c2b-cebc-4056-8af9-4c17b06c136f",
+  "store": "balsan",
+  "kind": "style",
+  "title": "레이어드펌 / 셋팅펌 / S컬펌",
+  "body": "",
+  "images": [
+   {
+    "h": 2400,
+    "w": 1351,
+    "path": "balsan/6d0af4ce-6b49-4871-ba35-adaef8fa524d.jpg"
+   },
+   {
+    "h": 2400,
+    "w": 1351,
+    "path": "balsan/2828764a-2986-4773-b2a2-403d28ddb946.jpg"
+   },
+   {
+    "h": 2400,
+    "w": 1351,
+    "path": "balsan/51af5d1c-e23b-4d2a-b408-236fc1317877.jpg"
+   }
+  ],
+  "designer": "jiyeon",
+  "category": "펌",
+  "start_date": null,
+  "end_date": null,
+  "hidden": false,
+  "created_at": "2026-12-29T10:38:54.904834+00:00",
+  "updated_at": "2026-12-29T10:38:54.904834+00:00"
+ },
+ {
   "id": "602519dc-e4c0-4c86-8722-f15df1b2e76f",
   "store": "balsan",
   "kind": "style",
