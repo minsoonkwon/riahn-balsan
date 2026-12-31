@@ -378,6 +378,7 @@
   
   
   
+  
   <!--BOARD-->
   <url>
     <loc>https://riahn-balsan.kr/news/</loc>
@@ -388,7 +389,7 @@
   </url>
   <url>
     <loc>https://riahn-balsan.kr/events/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/events/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/events/"/>
