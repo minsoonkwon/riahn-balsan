@@ -1,5 +1,46 @@
 [
  {
+  "id": "1210fc8b-dac0-4b14-bf3d-4d5fda76fd2d",
+  "store": "balsan",
+  "kind": "style",
+  "title": "염색 | 깊이감 있는 내추럴 브라운 컬러",
+  "body": "차분한 브라운 컬러로 자연스럽게 완성한 염색 스타일.\n은은한 컬러감과 매끄러운 윤기가 어우러져 부드러운 분위기를 연출합니다.",
+  "images": [
+   {
+    "h": 1288,
+    "w": 966,
+    "path": "balsan/8043012f-07f2-4275-95ae-2598f425cee3.jpg"
+   },
+   {
+    "h": 1229,
+    "w": 966,
+    "path": "balsan/ee8caa8f-73ef-499b-9e3e-0f0f26aaca67.jpg"
+   },
+   {
+    "h": 1231,
+    "w": 966,
+    "path": "balsan/7a5516f6-f655-4282-a448-0823a2702133.jpg"
+   },
+   {
+    "h": 1229,
+    "w": 966,
+    "path": "balsan/23f2a43a-2d20-4ced-bb17-efdc8bb9da85.jpg"
+   },
+   {
+    "h": 1229,
+    "w": 966,
+    "path": "balsan/fd9343de-80a6-4e0f-956d-68576c3a414e.jpg"
+   }
+  ],
+  "designer": "songgeun",
+  "category": "염색",
+  "start_date": null,
+  "end_date": null,
+  "hidden": false,
+  "created_at": "2027-01-01T05:32:49.053613+00:00",
+  "updated_at": "2027-01-01T05:32:49.053613+00:00"
+ },
+ {
   "id": "e77cef6a-5422-4a82-94c4-a95abf1f1c3d",
   "store": "balsan",
   "kind": "style",
