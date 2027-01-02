@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://riahn-balsan.kr/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://riahn-balsan.kr/en/"/>
@@ -384,10 +384,11 @@
   
   
   
+  
   <!--BOARD-->
   <url>
     <loc>https://riahn-balsan.kr/news/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/news/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/news/"/>
@@ -405,6 +406,13 @@
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/styles/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/styles/"/>
+  </url>
+  <url>
+    <loc>https://riahn-balsan.kr/news/20270102-b8ad25/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://riahn-balsan.kr/news/20270102-b8ad25/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://riahn-balsan.kr/news/20270102-b8ad25/"/>
   </url>
   <url>
     <loc>https://riahn-balsan.kr/styles/20270101-1210fc/</loc>
